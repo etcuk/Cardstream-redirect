@@ -6,10 +6,6 @@ exports.handler = async (event) => {
     };
   }
 
-  // Optional: log POST data
-  console.log("Cardstream POST received:", event.body);
-
-  // Redirect browser to Webflow success page
   return {
     statusCode: 302,
     headers: {
